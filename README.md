@@ -10,5 +10,6 @@ node --experimental-strip-types src/cli.ts prompts/ --min-ratio 0.2
 ```
 
 Each record carries the file, line number, dominant script, mix ratio and
-per-script counts. Tests run with
+per-script counts. Exit code 0 means the scan finished, 2 means bad flags or a
+missing path. Tests run with
 `node --experimental-strip-types --test tests/*.test.ts`.
